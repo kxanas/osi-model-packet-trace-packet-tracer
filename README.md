@@ -6,7 +6,7 @@ Cisco Packet Tracer lab: tracing a packet across two networks and a router, and 
 This project uses Packet Tracer **Simulation mode** to follow a packet from a PC in one network to a server in another network, across a router. At the server, the **OSI Model tab** shows how each layer checks its header, removes it, and passes the data upward (de-encapsulation).
 
 ## Topology
-![Network Topology](OSI-topology.png)
+![Network Topology](OSI.png)
 
 ## Network Design
 
